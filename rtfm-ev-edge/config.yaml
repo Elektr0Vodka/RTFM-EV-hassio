@@ -1,0 +1,53 @@
+# RTFM-EV (edge): follows every push to main.
+# CI in Elektr0Vodka/RTFM-EV rewrites the version line below
+# (scripts/set_addon_version.py). Versions are numbers only: <base>.<a>.<b>.<run>, e.g. 3.18.0.0.2.364.
+name: RTFM-EV (edge)
+version: "3.18.0.0.2.364"
+slug: rtfm_ev_edge
+description: "ALPHA, edge build of every main change. MeshCore web client, connects to a companion radio over TCP."
+url: https://github.com/Elektr0Vodka/RTFM-EV
+arch:
+  - amd64
+  - aarch64
+image: ghcr.io/elektr0vodka/rtfm-ev
+stage: experimental
+startup: application
+boot: auto
+
+# The app runs in add-on mode only when this is set (app/config.py).
+environment:
+  MESHCORE_HA_ADDON: "true"
+
+ingress: true
+ingress_port: 8000
+panel_icon: mdi:radio-tower
+panel_title: RTFM-EV edge
+
+# Off by default. Only answers when allow_direct_access is on (app/ha_addon/access.py).
+ports:
+  8000/tcp: null
+ports_description:
+  8000/tcp: "Direct web access, no login. Needs allow_direct_access."
+
+# Supervisor API: Ingress path, partial backup of the RemoteTerm add-on, self restart.
+hassio_api: true
+hassio_role: backup
+
+# Read-only access to Home Assistant backups for the RemoteTerm import.
+map:
+  - type: backup
+    read_only: true
+
+# Map tile cache lives beside the database in /data; keep it out of HA backups.
+backup_exclude:
+  - "*/tile_cache"
+
+options:
+  tcp_port: 5000
+  log_level: INFO
+  allow_direct_access: false
+schema:
+  tcp_host: str?
+  tcp_port: port
+  log_level: list(DEBUG|INFO|WARNING|ERROR)
+  allow_direct_access: bool
