@@ -1,8 +1,10 @@
 # RTFM-EV (alpha)
 
+> **Not available yet.** There is no RTFM-EV release for this add-on to install. Use **RTFM-EV (edge)** until the first release.
+
 > **Alpha.** Expect breakage. Keep Home Assistant backups, and report problems on [Elektr0Vodka/RTFM-EV](https://github.com/Elektr0Vodka/RTFM-EV/issues).
 
-RTFM-EV is a web client for a MeshCore companion radio. This add-on runs it inside Home Assistant and opens it in the sidebar.
+RTFM-EV is a web client for a MeshCore companion radio. This add-on (newer Home Assistant versions say "app") runs it inside Home Assistant and opens it in the sidebar.
 
 Runs on amd64 and aarch64. aarch64 is built by CI but not yet tested on hardware.
 
@@ -33,9 +35,9 @@ Run either **RTFM-EV** or **RTFM-EV (edge)**, not both.
 
 RTFM-EV can take over the contacts, channels and messages of the RemoteTerm add-on through a Home Assistant backup:
 
-- **Let RTFM-EV make the backup:** in RTFM-EV, **Settings > Database > Import from RemoteTerm**, **Make a backup now**, then **Import** on the new backup.
-- **Make it yourself:** in Home Assistant, **Settings > System > Backups**, make a partial backup of only the RemoteTerm add-on, **without a password**. It then shows up under **Import from RemoteTerm**.
+- **Let RTFM-EV make the backup:** in RTFM-EV, **Settings > Data and storage > Import from RemoteTerm (Home Assistant)**, **Make a backup now**, then **Import** on the new backup.
+- **Make it yourself:** in Home Assistant, **Settings > System > Backups**, make a partial backup of only the RemoteTerm add-on, **without a password**. It then shows up in the same import list.
 
 The import replaces RTFM-EV's database when the add-on restarts; the current database is saved first. Encrypted backups cannot be imported.
 
-More: [README_HA.md](https://github.com/Elektr0Vodka/RTFM-EV/blob/main/README_HA.md).
+More: [Home Assistant add-on](https://github.com/Elektr0Vodka/RTFM-EV/blob/main/docs/install/home-assistant-addon.md).
