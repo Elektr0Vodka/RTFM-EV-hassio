@@ -4,7 +4,7 @@
 name: RTFM-EV
 version: "3.18.0.0.3"
 slug: rtfm_ev
-description: "ALPHA. MeshCore web client, connects to a companion radio over TCP."
+description: "NOT AVAILABLE YET, use RTFM-EV (edge). ALPHA. MeshCore web client, connects to a companion radio over TCP."
 url: https://github.com/Elektr0Vodka/RTFM-EV
 arch:
   - amd64

@@ -8,9 +8,9 @@ Home Assistant add-on repository for [RTFM-EV](https://github.com/Elektr0Vodka/R
 
 Needs Home Assistant OS or Supervised, on amd64 or aarch64.
 
-1. **Settings > Add-ons > Add-on Store**, three-dot menu, **Repositories**, add `https://github.com/Elektr0Vodka/RTFM-EV-hassio`.
+1. **Settings > Apps > Install app** (older Home Assistant versions: **Settings > Add-ons > Add-on Store**), three-dot menu, **Repositories**, add `https://github.com/Elektr0Vodka/RTFM-EV-hassio`.
 2. Install one of:
-   - **RTFM-EV**: follows releases.
+   - **RTFM-EV**: follows releases. **Not available yet**: there is no release to install.
    - **RTFM-EV (edge)**: follows every change on `main`.
 
    Run one at a time; both want the same radio.
