@@ -2,7 +2,7 @@
 # CI in Elektr0Vodka/RTFM-EV rewrites the version line below
 # (scripts/set_addon_version.py). Versions are numbers only: <base>.<a>.<b>.<run>, e.g. 3.18.0.0.2.364.
 name: RTFM-EV (edge)
-version: "3.18.0.0.2.521"
+version: "3.18.0.0.2.522"
 slug: rtfm_ev_edge
 description: "ALPHA, edge build of every main change. MeshCore web client, connects to a companion radio over TCP."
 url: https://github.com/Elektr0Vodka/RTFM-EV
